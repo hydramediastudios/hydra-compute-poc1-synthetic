@@ -1,0 +1,16 @@
+{
+  "name": "poc1-static-sample",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Disposable synthetic static page for a future hosting check.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "vite": "6.4.6"
+  }
+}
